@@ -1,0 +1,25 @@
+<svg width="101" height="30" viewBox="0 0 101 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M46.184 15.032H51.704V9.416H46.184V15.032ZM55.736 9.128V15.2L53.792 17.144L56.696 23H52.184L50.048 18.248H46.184V23H42.152V6.2H52.808L55.736 9.128ZM57.71 26.36V23H63.71L64.214 21.08H60.062L56.918 9.56H61.046L63.062 17.864H64.934L66.878 9.56H70.982L66.566 26.36H57.71ZM72.2926 23V9.56H81.9886L84.8686 12.44V23H80.8366V13.064H76.3246V23H72.2926ZM86.9834 20.264V12.296L89.7194 9.56H96.7274L99.4634 12.296V20.264L96.7274 23H89.7194L86.9834 20.264ZM91.0154 19.784H95.4314V12.776H91.0154V19.784Z" fill="white"/>
+<g clip-path="url(#clip0_2_634)">
+<mask id="mask0_2_634" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="31" height="30">
+<path d="M30.5484 29.7711V23.853L24.4995 17.935H30.5484V6.0989L24.4995 0.180862H0.304199V29.7711H6.35304V23.853L12.4019 17.935L18.4507 23.853V29.7711H30.5484ZM24.4995 17.935H12.4019V6.0989H18.4507L24.4995 12.0169V17.935Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_2_634)">
+<mask id="mask1_2_634" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="31" height="30">
+<path d="M30.5484 0.180862H0.304199V29.7711H30.5484V0.180862Z" fill="white"/>
+</mask>
+<g mask="url(#mask1_2_634)">
+<rect width="31" height="30" transform="matrix(1 0 0 -1 0 30)" fill="url(#paint0_linear_2_634)"/>
+</g>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_2_634" x1="0" y1="0" x2="29.9839" y2="30.9833" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2A82D9"/>
+<stop offset="1" stop-color="#5AD1E6"/>
+</linearGradient>
+<clipPath id="clip0_2_634">
+<rect width="31" height="30" fill="white"/>
+</clipPath>
+</defs>
+</svg>
